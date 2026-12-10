@@ -4,7 +4,7 @@ layout: home
 hero:
   name: 稿定创作者助手
   text: 让作品和激励数据更清楚
-  tagline: 在稿定页面查看作品、流量、会员和激励记录。
+  tagline: 在稿定页面查看作品、流量、会员和激励记录。19.9 元买断，后续免费更新。
   actions:
     - theme: brand
       text: 开始使用
